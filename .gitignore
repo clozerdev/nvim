@@ -1,2 +1,8 @@
+# Local Lua language server configuration
 .luarc.json
 .luarc.jsonc
+
+# Local files
+.DS_Store
+*.swp
+*.swo
